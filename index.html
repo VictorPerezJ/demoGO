@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO LOCAL Y GLOBAL (DATOS FICTICIOS) -->
+    <title>Dentista en Cuernavaca | Smile Center | Dra. Elena Martínez</title>
+    <meta name="description" content="Atención dental de vanguardia en Cuernavaca. Especialistas en ortodoncia, estética dental y salud bucal integral. Agenda tu valoración en Smile Center.">
+    <meta name="keywords" content="dentista en Cuernavaca, clínica dental Morelos, ortodoncia invisible, diseño de sonrisa, dentista profesional">
+    <link rel="canonical" href="https://smilecenter-ficticio.com.mx/">
+    <meta name="robots" content="index, follow">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="Smile Center | Dra. Elena Martínez - Expertos en Sonrisas">
+    <meta property="og:description" content="Transformamos tu sonrisa con tecnología avanzada y un trato humano en el corazón de Morelos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://smilecenter-ficticio.com.mx/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1200">
+    <meta property="og:locale" content="es_MX">
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Smile Center - Tu Sonrisa en Buenas Manos">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- SCHEMA JSON-LD (DATOS FICTICIOS) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dentist",
+      "name": "Smile Center | Dra. Elena Martínez",
+      "alternateName": "Clínica Dental Smile Center",
+      "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
+      "telephone": "+527770001122",
+      "url": "https://smilecenter-ficticio.com.mx/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Universidad 123, Colonia Bella Vista",
+        "addressLocality": "Cuernavaca",
+        "addressRegion": "Morelos",
+        "postalCode": "62000",
+        "addressCountry": "MX"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.9225,
+        "longitude": -99.2348
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday"],
+          "opens": "09:00",
+          "closes": "14:00"
+        }
+      ],
+      "areaServed": ["Cuernavaca", "Jiutepec", "Temixco"]
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary: #007bff;
+            --secondary: #20c997;
+            --accent: #f0f9ff;
+            --text-main: #1a1d20;
+            --text-light: #6c757d;
+            --white: #ffffff;
+            --success: #25d366;
+            --shadow: 0 10px 40px rgba(0, 123, 255, 0.1);
+            --radius: 16px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; color: var(--text-main); line-height: 1.6; background-color: var(--white); }
+        h1, h2, h3 { font-family: 'Poppins', sans-serif; font-weight: 700; line-height: 1.2; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        
+        /* HEADER */
+        header { 
+            position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(15px); border-bottom: 1px solid #f0f0f0; transition: 0.3s;
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; height: 80px; }
+        .logo { display: flex; flex-direction: column; text-decoration: none; }
+        .logo .name { font-size: 1.5rem; color: var(--primary); letter-spacing: -1px; }
+        .logo .sub { font-size: 0.8rem; color: var(--text-light); text-transform: uppercase; font-weight: 600; }
+        
+        .nav-links { display: flex; gap: 32px; list-style: none; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-main); font-weight: 500; transition: 0.2s; font-size: 0.95rem; }
+        .nav-links a:hover { color: var(--primary); }
+        
+        .btn { 
+            display: inline-flex; align-items: center; justify-content: center; 
+            padding: 14px 28px; border-radius: 50px; font-weight: 600; 
+            text-decoration: none; transition: 0.3s; border: none; cursor: pointer;
+            font-size: 1rem;
+        }
+        .btn-primary { background: var(--primary); color: var(--white); box-shadow: 0 8px 20px rgba(0, 123, 255, 0.3); }
+        .btn-primary:hover { background: #0056b3; transform: translateY(-3px); }
+        .btn-outline { border: 2px solid var(--primary); color: var(--primary); }
+        .btn-outline:hover { background: var(--primary); color: var(--white); }
+
+        /* HERO */
+        .hero { padding: 100px 0; background: radial-gradient(circle at top right, #eef7ff 0%, #ffffff 70%); overflow: hidden; }
+        .hero-flex { display: flex; align-items: center; gap: 60px; }
+        .hero-content { flex: 1.2; }
+        .hero-image { flex: 0.8; position: relative; }
+        .hero-image img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
+        
+        .badge { 
+            background: #e7f3ff; color: var(--primary); padding: 8px 18px; 
+            border-radius: 30px; font-size: 0.8rem; font-weight: 700; display: inline-block; margin-bottom: 20px;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 24px; color: var(--primary); letter-spacing: -1.5px; }
+        .hero p { font-size: 1.25rem; color: var(--text-light); margin-bottom: 40px; }
+        .hero-btns { display: flex; gap: 20px; flex-wrap: wrap; }
+
+        /* TRUST BAR */
+        .trust-bar { padding: 50px 0; background: var(--white); }
+        .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; text-align: center; }
+        .trust-item h3 { font-size: 2rem; color: var(--primary); margin-bottom: 5px; }
+        .trust-item p { color: var(--text-light); font-weight: 500; }
+
+        /* SERVICES */
+        .section-padding { padding: 100px 0; }
+        .section-header { text-align: center; margin-bottom: 70px; }
+        .section-header h2 { font-size: 2.8rem; margin-bottom: 20px; color: var(--primary); }
+        .section-header p { color: var(--text-light); max-width: 650px; margin: 0 auto; font-size: 1.1rem; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; }
+        .service-card { 
+            background: var(--white); border: 1px solid #f8f9fa; padding: 50px; 
+            border-radius: var(--radius); transition: 0.4s; position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+        }
+        .service-card:hover { transform: translateY(-12px); box-shadow: var(--shadow); }
+        .service-icon { width: 70px; height: 70px; background: var(--accent); border-radius: 20px; margin-bottom: 25px; display: flex; align-items: center; justify-content: center; }
+        .service-icon svg { width: 35px; color: var(--primary); }
+        .service-card h3 { margin-bottom: 15px; font-size: 1.4rem; }
+
+        /* PRICING TABLE */
+        .pricing-section { background: #fdfdfd; border-top: 1px solid #f0f0f0; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .price-card { 
+            background: var(--white); padding: 50px 40px; border-radius: var(--radius); 
+            text-align: center; border: 1px solid #eee; transition: 0.3s;
+        }
+        .price-card.featured { border: 2px solid var(--primary); transform: scale(1.05); z-index: 2; box-shadow: var(--shadow); }
+        .price-tag { font-size: 3rem; font-weight: 800; color: var(--primary); margin: 25px 0; }
+        .price-tag span { font-size: 1.1rem; color: var(--text-light); font-weight: 400; }
+        .price-features { list-style: none; margin: 30px 0; text-align: left; }
+        .price-features li { margin-bottom: 15px; font-size: 0.95rem; display: flex; align-items: center; gap: 12px; color: var(--text-light); }
+        .price-features li::before { content: "✓"; color: var(--secondary); font-weight: bold; }
+
+        /* GALLERY */
+        .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .gallery-item { border-radius: 14px; overflow: hidden; aspect-ratio: 1 / 1; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s cubic-bezier(0.2, 1, 0.3, 1); }
+        .gallery-item:hover img { transform: scale(1.15); filter: brightness(0.9); }
+
+        /* CONTACT SECTION */
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+        .info-box { margin-bottom: 35px; }
+        .info-box h4 { margin-bottom: 10px; color: var(--primary); font-size: 1.1rem; }
+        .info-box p { color: var(--text-light); }
+
+        .form-card { background: var(--white); padding: 50px; border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid #f0f7ff; }
+        .form-group { margin-bottom: 25px; }
+        .form-group label { display: block; margin-bottom: 10px; font-weight: 600; font-size: 0.9rem; }
+        .form-group input, .form-group select, .form-group textarea { 
+            width: 100%; padding: 14px 18px; border: 1px solid #e9ecef; border-radius: 12px; 
+            font-family: inherit; font-size: 1rem; outline: none; transition: 0.3s; background: #fbfcfe;
+        }
+        .form-group input:focus, .form-group textarea:focus { border-color: var(--primary); background: #fff; box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.05); }
+
+        /* WHATSAPP FLOAT */
+        .wa-float { 
+            position: fixed; bottom: 40px; right: 40px; background: var(--success); 
+            color: white; width: 65px; height: 65px; border-radius: 50%; 
+            display: flex; align-items: center; justify-content: center; 
+            box-shadow: 0 12px 24px rgba(37, 211, 102, 0.4); z-index: 999; 
+            text-decoration: none; transition: 0.4s;
+        }
+        .wa-float:hover { transform: scale(1.1) rotate(10deg); }
+        .wa-float svg { width: 34px; height: 34px; fill: white; }
+
+        /* FOOTER */
+        footer { background: #0b0e11; color: #ffffff; padding: 80px 0 40px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; margin-bottom: 60px; }
+        .footer-logo { font-size: 1.8rem; font-weight: 700; margin-bottom: 20px; display: block; color: var(--white); }
+        .footer-links h4 { margin-bottom: 25px; font-size: 1.2rem; border-left: 3px solid var(--primary); padding-left: 15px; }
+        .footer-links ul { list-style: none; }
+        .footer-links li { margin-bottom: 12px; }
+        .footer-links a { color: #8a8d91; text-decoration: none; transition: 0.2s; }
+        .footer-links a:hover { color: var(--white); padding-left: 5px; }
+        .copyright { text-align: center; color: #5a5d61; font-size: 0.9rem; border-top: 1px solid #1f2327; padding-top: 40px; }
+
+        /* RESPONSIVE */
+        @media (max-width: 992px) {
+            .hero-flex { flex-direction: column; text-align: center; }
+            .hero h1 { font-size: 2.8rem; }
+            .hero-btns { justify-content: center; }
+            .contact-grid { grid-template-columns: 1fr; gap: 50px; }
+            .hero-image { order: -1; max-width: 400px; margin: 0 auto; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .section-padding { padding: 70px 0; }
+            .hero h1 { font-size: 2.2rem; }
+            .wa-float { bottom: 20px; right: 20px; width: 55px; height: 55px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BOTÓN WHATSAPP -->
+    <a href="https://wa.me/527770001122?text=Hola%20Smile%20Center,%20quisiera%20agendar%20una%20valoración%20con%20la%20Dra.%20Elena" class="wa-float" target="_blank" aria-label="Chat WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-4.821 7.603c-1.907 0-3.776-.512-5.41-1.478l-.388-.23-4.024 1.055 1.074-3.922-.252-.402A9.941 9.941 0 013.332 12.03c0-5.513 4.484-9.997 9.998-9.997 5.513 0 9.997 4.484 9.997 9.997 0 5.513-4.484 9.997-9.998 9.997m0-21.332c-6.25 0-11.334 5.083-11.334 11.334 0 2 .521 3.948 1.512 5.66L1 23l5.223-1.371c1.649.899 3.509 1.372 5.41 1.372 6.25 0 11.334-5.084 11.334-11.334 0-6.25-5.084-11.334-11.334-11.334z"/></svg>
+    </a>
+
+    <!-- HEADER -->
+    <header id="header">
+        <nav class="container">
+            <a href="#" class="logo">
+                <span class="name">Smile <strong>Center</strong></span>
+                <span class="sub">Dra. Elena Martínez</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#inversion">Tratamientos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#contacto" class="btn btn-primary">Agendar Ahora</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <div class="container hero-flex">
+            <div class="hero-content">
+                <span class="badge">Atención Dental Premium en Cuernavaca</span>
+                <h1>Diseñamos la sonrisa que siempre soñaste</h1>
+                <p>Especialistas en odontología estética y salud bucal avanzada. Brindamos confianza y bienestar a través de tecnología de punta y un equipo profesional altamente calificado.</p>
+                <div class="hero-btns">
+                    <a href="https://wa.me/527770001122" class="btn btn-primary">Agendar por WhatsApp</a>
+                    <a href="tel:+527770001122" class="btn btn-outline">Llamar a Clínica</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=800" alt="Consultorio Dental de Dra. Elena Martínez">
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+        <div class="container trust-grid">
+            <div class="trust-item">
+                <h3>+15</h3>
+                <p>Años de Trayectoria</p>
+            </div>
+            <div class="trust-item">
+                <h3>8,000+</h3>
+                <p>Pacientes Felices</p>
+            </div>
+            <div class="trust-item">
+                <h3>VIP</h3>
+                <p>Atención Exclusiva</p>
+            </div>
+            <div class="trust-item">
+                <h3>Morelos</h3>
+                <p>Líderes en Estética</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Servicios Especializados</h2>
+                <p>Ofrecemos soluciones integrales para que presumas una sonrisa saludable y radiante todos los días.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 12l5 5L22 7M2 12l5 5L12 12"/></svg>
+                    </div>
+                    <h3>Ortodoncia Invisible</h3>
+                    <p>Alinea tus dientes sin que nadie lo note con los sistemas más modernos y cómodos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+                    </div>
+                    <h3>Rehabilitación Estética</h3>
+                    <p>Carillas de porcelana y diseño de sonrisa personalizado para una apariencia natural y perfecta.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Prevención Avanzada</h3>
+                    <p>Cuidado meticuloso para mantener tus encías y dientes sanos durante toda la vida.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INVERSIÓN (PRICING FICTICIO) -->
+    <section id="inversion" class="section-padding pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Paquetes de Cuidado</h2>
+                <p>Transparencia en cada tratamiento. Consulta nuestras opciones de inversión inicial.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Valoración Experta</h3>
+                    <div class="price-tag">$450 <span>MXN</span></div>
+                    <ul class="price-features">
+                        <li>Examen clínico completo</li>
+                        <li>Escaneo intraoral básico</li>
+                        <li>Plan de tratamiento digital</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline btn-block">Solicitar Cita</a>
+                </div>
+                <div class="price-card featured">
+                    <span class="badge">Favorito</span>
+                    <h3>Blanqueamiento Láser</h3>
+                    <div class="price-tag">$1,800 <span>MXN</span></div>
+                    <ul class="price-features">
+                        <li>Resultados en una sesión</li>
+                        <li>Protección de esmalte</li>
+                        <li>Kit de mantenimiento en casa</li>
+                        <li>Limpieza de regalo</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary btn-block">Aprovechar Promo</a>
+                </div>
+                <div class="price-card">
+                    <h3>Invisalign Go</h3>
+                    <div class="price-tag">Desde $1,200 <span>Mensuales</span></div>
+                    <ul class="price-features">
+                        <li>Alineadores transparentes</li>
+                        <li>Citas cada 6 semanas</li>
+                        <li>Seguro de refinamiento</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline btn-block">Ver Financiamiento</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Smile Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=400" alt="Clínica Smile Center"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?q=80&w=400" alt="Tecnología Dental Avanzada"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1468493858157-0da44aaf1d13?q=80&w=400" alt="Instalaciones Médicas"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400" alt="Paciente Feliz"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO (DATOS FICTICIOS) -->
+    <section id="contacto" class="section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div>
+                    <h2>Habla con nosotros</h2>
+                    <p style="margin-bottom: 30px;">Estamos listos para resolver todas tus dudas sobre salud bucal y estética.</p>
+                    
+                    <div class="info-box">
+                        <h4>📍 Nuestra Ubicación</h4>
+                        <p>Av. Universidad 123, Colonia Bella Vista, 62000 Cuernavaca, Morelos, México.</p>
+                    </div>
+                    
+                    <div class="info-box">
+                        <h4>📞 Teléfonos</h4>
+                        <p><a href="tel:+527770001122" style="color: var(--primary); text-decoration: none; font-weight: 700;">+52 777 000 1122</a></p>
+                    </div>
+                    
+                    <div class="info-box">
+                        <h4>⏰ Horarios</h4>
+                        <p>Lunes a Viernes: 8:00 AM - 8:00 PM<br>Sábados: 9:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <h3>¿Te llamamos?</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 30px;">Ingresa tus datos y un especialista te contactará en menos de 2 horas.</p>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>Nombre y Apellidos</label>
+                            <input type="text" id="name" placeholder="Tu nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label>WhatsApp</label>
+                            <input type="tel" id="phone" placeholder="777 000 0000" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Tratamiento de Interés</label>
+                            <select id="service">
+                                <option>Estética Dental (Carillas)</option>
+                                <option>Ortodoncia Invisible</option>
+                                <option>Implantes y Cirugía</option>
+                                <option>Limpieza y Blanqueamiento</option>
+                                <option>Revisión Inicial</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Comentarios adicionales</label>
+                            <textarea id="message" rows="3" placeholder="¿Cómo podemos ayudarte?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <span class="footer-logo">Smile Center</span>
+                    <p style="color: #6c757d;">Innovación en salud dental para pacientes exigentes que buscan resultados excepcionales. Dirigido por la Dra. Elena Martínez.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Directorio</h4>
+                    <ul>
+                        <li><a href="#inicio">Home</a></li>
+                        <li><a href="#servicios">Especialidades</a></li>
+                        <li><a href="#inversion">Costos</a></li>
+                        <li><a href="#contacto">Citas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Zonas de Cobertura</h4>
+                    <ul>
+                        <li><a href="#contacto">Cuernavaca Centro</a></li>
+                        <li><a href="#contacto">Jiutepec</a></li>
+                        <li><a href="#contacto">Temixco</a></li>
+                        <li><a href="#contacto">Xochitepec</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Smile Center | Clínica Dental Dra. Elena Martínez. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // HEADER EFFECT
+        window.onscroll = function() {
+            const header = document.getElementById("header");
+            if (window.pageYOffset > 50) {
+                header.style.padding = "10px 0";
+                header.style.background = "rgba(255, 255, 255, 0.98)";
+                header.style.boxShadow = "0 4px 30px rgba(0,0,0,0.05)";
+            } else {
+                header.style.padding = "20px 0";
+                header.style.background = "rgba(255, 255, 255, 0.9)";
+                header.style.boxShadow = "none";
+            }
+        };
+
+        // WHATSAPP FORM INTEGRATION
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const msg = document.getElementById('message').value;
+            
+            const whatsappMsg = `Hola Smile Center, soy ${name}. Me interesa el tratamiento de ${service}. ${msg}`;
+            const url = `https://wa.me/527770001122?text=${encodeURIComponent(whatsappMsg)}`;
+            
+            window.open(url, '_blank');
+        });
+
+        // SMOOTH SCROLL
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
